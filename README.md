@@ -6,6 +6,7 @@
 <li>🚀 Experienced in HTML, CSS, JavaScript, React, Node.js, Express</li>
 <li>🤝 Open to collaborating on innovative projects in web development, automation, and data-driven solutions</li>
 <li>⚡ Fun fact: Outside of coding, I love riding my motorcycle and exploring new challenges</li>
+<li>🌐 Portfolio: https://ln-harris.github.io/portfolio/</li>
 <li>📬 Reach me at: harrisnl95@gmail.com</li>
 </ul>
 <!---
