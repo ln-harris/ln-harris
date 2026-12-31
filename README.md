@@ -5,7 +5,7 @@
 <li>💻 Full Stack Software Engineer | Passionate about building scalable, user-friendly applications</li>
 <li>🚀 Experienced in HTML, CSS, JavaScript, React, Node.js, Express</li>
 <li>🤝 Open to collaborating on innovative projects in web development, automation, and data-driven solutions</li>
-<li>⚡ Fun fact: Outside of coding, I love riding my motorcycle and exploring new challenges</li>
+<li>⚡ Fun fact: Outside of coding, you can catch me at the gym, exploring nature, or playing chess and basketball</li>
 <li>🌐 Portfolio: https://ln-harris.github.io/portfolio/</li>
 <li>📬 Reach me at: harrisnl95@gmail.com</li>
 </ul>
